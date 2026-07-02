@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dr. Mikenah Joy Vega, DMD</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+  :root {
+    --cream: #FAF8F4;
+    --warm-white: #F5F2EC;
+    --sand: #E8E0D4;
+    --taupe: #C4B9A8;
+    --clay: #9E8E7A;
+    --espresso: #3A2E26;
+    --deep: #1C1612;
+    --gold: #B89B6E;
+    --gold-light: #D4B98A;
+    --accent: #7A6B5A;
+  }
+  html { scroll-behavior: smooth; }
+  body { font-family: 'Jost', sans-serif; background: var(--cream); color: var(--espresso); font-weight: 300; overflow-x: hidden; }
+
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    display: flex; justify-content: space-between; align-items: center;
+    padding: 1.5rem 4rem;
+    background: rgba(250,248,244,0.93); backdrop-filter: blur(8px);
+    border-bottom: 0.5px solid var(--sand);
+  }
+  .nav-logo { font-family: 'Cormorant Garamond', serif; font-size: 1.05rem; font-weight: 400; letter-spacing: 0.12em; color: var(--espresso); text-transform: uppercase; }
+  .nav-links { display: flex; gap: 2.5rem; list-style: none; }
+  .nav-links a { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--clay); text-decoration: none; transition: color 0.2s; }
+  .nav-links a:hover { color: var(--espresso); }
+
+  .hero { min-height: 100vh; display: grid; grid-template-columns: 1fr 1fr; padding-top: 5rem; }
+  .hero-left { display: flex; flex-direction: column; justify-content: center; padding: 6rem 4rem; }
+  .hero-eyebrow { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; display: flex; align-items: center; gap: 0.8rem; }
+  .gold-rule { display: inline-block; width: 32px; height: 1.5px; background: var(--gold); flex-shrink: 0; }
+  .hero-name { font-family: 'Cormorant Garamond', serif; font-size: clamp(3rem, 4.8vw, 5rem); font-weight: 300; line-height: 1.05; color: var(--deep); margin-bottom: 0.5rem; }
+  .hero-name em { font-style: italic; color: var(--clay); }
+  .hero-tagline { font-family: 'Cormorant Garamond', serif; font-size: 1.25rem; font-weight: 300; font-style: italic; color: var(--clay); margin: 1.8rem 0 2.5rem; letter-spacing: 0.02em; line-height: 1.5; border-left: 1.5px solid var(--gold); padding-left: 1.2rem; }
+  .hero-pills { display: flex; flex-wrap: wrap; gap: 0.6rem; margin-bottom: 3rem; }
+  .pill { font-size: 0.65rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--accent); border: 0.5px solid var(--taupe); padding: 0.42rem 0.9rem; }
+  .hero-ctas { display: flex; gap: 1rem; align-items: center; }
+  .btn-primary { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cream); background: var(--espresso); padding: 1rem 2rem; border: none; cursor: pointer; text-decoration: none; transition: background 0.2s; display: inline-block; }
+  .btn-primary:hover { background: var(--deep); }
+  .btn-ghost { font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--espresso); background: transparent; padding: 1rem 2rem; border: 0.5px solid var(--taupe); cursor: pointer; text-decoration: none; transition: border-color 0.2s; display: inline-block; }
+  .btn-ghost:hover { border-color: var(--espresso); }
+
+  .hero-right { position: relative; background: var(--warm-white); display: flex; align-items: flex-end; justify-content: center; overflow: hidden; }
+  .hero-photo-placeholder { width: 100%; height: 100%; min-height: 600px; background: linear-gradient(160deg, #E8E0D4 0%, #D4C9B8 40%, #C4B6A2 100%); display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 0.8rem; }
+  .photo-icon { width: 52px; height: 52px; border-radius: 50%; border: 1.5px solid var(--taupe); display: flex; align-items: center; justify-content: center; }
+  .photo-note { font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--clay); text-align: center; max-width: 160px; line-height: 1.6; }
+  .hero-stat-bar { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(250,248,244,0.95); border-top: 0.5px solid var(--sand); display: flex; justify-content: space-around; padding: 1.2rem 2rem; }
+  .hero-stat { text-align: center; }
+  .hero-stat-num { font-family: 'Cormorant Garamond', serif; font-size: 1.6rem; font-weight: 400; color: var(--espresso); display: block; }
+  .hero-stat-label { font-size: 0.6rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--clay); display: block; margin-top: 0.2rem; }
+
+  .section-divider { height: 0.5px; background: var(--sand); margin: 0 4rem; }
+
+  .about { display: grid; grid-template-columns: 1fr 1.6fr; gap: 0; padding: 7rem 4rem; }
+  .about-label { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); padding-top: 0.3rem; display: flex; align-items: flex-start; gap: 0.7rem; }
+  .about-headline { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; font-weight: 300; line-height: 1.2; color: var(--deep); margin-bottom: 2rem; }
+  .about-headline em { font-style: italic; color: var(--clay); }
+  .about-text { font-size: 0.93rem; line-height: 1.9; color: var(--accent); margin-bottom: 1.3rem; max-width: 580px; }
+  .about-credentials { display: grid; grid-template-columns: 1fr 1fr; gap: 1.5rem; margin-top: 3rem; padding-top: 3rem; border-top: 0.5px solid var(--sand); }
+  .credential-title { font-size: 0.7rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--espresso); font-weight: 500; display: block; margin-bottom: 0.35rem; }
+  .credential-sub { font-size: 0.82rem; color: var(--clay); line-height: 1.55; display: block; }
+
+  .expertise { background: var(--espresso); padding: 7rem 4rem; color: var(--cream); }
+  .expertise-top { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 4rem; }
+  .expertise-label { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); display: flex; align-items: center; gap: 0.7rem; }
+  .expertise-headline { font-family: 'Cormorant Garamond', serif; font-size: 2.6rem; font-weight: 300; color: var(--cream); max-width: 420px; line-height: 1.15; }
+  .expertise-headline em { font-style: italic; color: var(--gold-light); }
+  .expertise-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 0; border-top: 0.5px solid rgba(196,185,168,0.25); }
+  .expertise-item { padding: 2.5rem 2rem 2.5rem 0; border-right: 0.5px solid rgba(196,185,168,0.25); }
+  .expertise-item:last-child { border-right: none; padding-right: 0; }
+  .expertise-item:not(:first-child) { padding-left: 2rem; }
+  .expertise-num { font-family: 'Cormorant Garamond', serif; font-size: 1rem; color: var(--gold); margin-bottom: 1.2rem; display: block; }
+  .expertise-name { font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 400; color: var(--cream); margin-bottom: 0.8rem; line-height: 1.2; }
+  .expertise-desc { font-size: 0.82rem; line-height: 1.8; color: var(--taupe); }
+
+  .philosophy { padding: 7rem 4rem; background: var(--warm-white); border-top: 0.5px solid var(--sand); }
+  .philosophy-inner { max-width: 780px; margin: 0 auto; text-align: center; }
+  .philosophy-label { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin-bottom: 2.5rem; display: block; }
+  .philosophy-quote { font-family: 'Cormorant Garamond', serif; font-size: clamp(1.8rem, 3vw, 2.6rem); font-weight: 300; font-style: italic; color: var(--deep); line-height: 1.35; margin-bottom: 2rem; }
+  .philosophy-sub { font-size: 0.9rem; line-height: 1.85; color: var(--accent); max-width: 580px; margin: 0 auto; }
+
+  .speaking { padding: 7rem 4rem; display: grid; grid-template-columns: 1.6fr 1fr; gap: 6rem; align-items: start; }
+  .speaking-label { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; display: flex; align-items: center; gap: 0.7rem; }
+  .speaking-headline { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; font-weight: 300; color: var(--deep); line-height: 1.15; margin-bottom: 1.8rem; }
+  .speaking-headline em { font-style: italic; color: var(--clay); }
+  .speaking-text { font-size: 0.92rem; line-height: 1.88; color: var(--accent); margin-bottom: 2.5rem; max-width: 520px; }
+  .speaking-topics { display: flex; flex-direction: column; border-top: 0.5px solid var(--sand); }
+  .topic-row { display: flex; align-items: center; justify-content: space-between; padding: 1rem 0; border-bottom: 0.5px solid var(--sand); font-size: 0.82rem; color: var(--accent); }
+  .topic-arrow { color: var(--taupe); }
+  .speaking-aside { padding-top: 4.5rem; }
+  .speaking-quote { font-family: 'Cormorant Garamond', serif; font-size: 1.5rem; font-weight: 300; font-style: italic; color: var(--espresso); line-height: 1.4; border-left: 2px solid var(--gold); padding-left: 1.5rem; margin-bottom: 1.2rem; }
+  .speaking-quote-attr { font-size: 0.68rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--clay); padding-left: 1.5rem; display: block; margin-bottom: 2.5rem; }
+  .speaking-box { background: var(--warm-white); border: 0.5px solid var(--sand); padding: 2rem; }
+  .speaking-box-label { font-size: 0.65rem; letter-spacing: 0.22em; text-transform: uppercase; color: var(--gold); margin-bottom: 0.8rem; display: block; }
+  .speaking-box-text { font-size: 0.84rem; line-height: 1.75; color: var(--accent); margin-bottom: 1.5rem; }
+
+  .contact { background: var(--cream); border-top: 0.5px solid var(--sand); padding: 7rem 4rem; display: grid; grid-template-columns: 1fr 1.4fr; gap: 6rem; align-items: start; }
+  .contact-label { font-size: 0.68rem; letter-spacing: 0.28em; text-transform: uppercase; color: var(--gold); margin-bottom: 2rem; display: flex; align-items: center; gap: 0.7rem; }
+  .contact-headline { font-family: 'Cormorant Garamond', serif; font-size: 2.5rem; font-weight: 300; color: var(--deep); line-height: 1.15; margin-bottom: 1.5rem; }
+  .contact-headline em { font-style: italic; color: var(--clay); }
+  .contact-text { font-size: 0.88rem; line-height: 1.82; color: var(--accent); margin-bottom: 2.5rem; }
+  .contact-links { display: flex; flex-direction: column; gap: 0.65rem; }
+  .contact-link { font-size: 0.7rem; letter-spacing: 0.18em; text-transform: uppercase; color: var(--espresso); text-decoration: none; display: flex; align-items: center; gap: 0.8rem; }
+  .contact-link .link-rule { display: inline-block; width: 24px; height: 0.5px; background: var(--gold); flex-shrink: 0; }
+  .contact-form { display: flex; flex-direction: column; gap: 1.2rem; }
+  .form-group { display: flex; flex-direction: column; gap: 0.4rem; }
+  .form-label { font-size: 0.65rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--clay); }
+  .form-input, .form-select, .form-textarea { font-family: 'Jost', sans-serif; font-size: 0.88rem; font-weight: 300; color: var(--espresso); background: var(--warm-white); border: 0.5px solid var(--sand); padding: 0.85rem 1rem; outline: none; transition: border-color 0.2s; width: 100%; border-radius: 0; appearance: none; }
+  .form-input:focus, .form-select:focus, .form-textarea:focus { border-color: var(--clay); }
+  .form-textarea { resize: vertical; min-height: 120px; }
+  .form-submit { font-family: 'Jost', sans-serif; font-size: 0.68rem; letter-spacing: 0.2em; text-transform: uppercase; color: var(--cream); background: var(--espresso); border: none; padding: 1.1rem 2rem; cursor: pointer; transition: background 0.2s; align-self: flex-start; }
+  .form-submit:hover { background: var(--deep); }
+
+  footer { background: var(--deep); padding: 2.5rem 4rem; display: flex; justify-content: space-between; align-items: center; }
+  .footer-logo { font-family: 'Cormorant Garamond', serif; font-size: 0.9rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--taupe); }
+  .footer-copy { font-size: 0.65rem; letter-spacing: 0.1em; color: var(--clay); }
+  .footer-social { display: flex; gap: 1.5rem; }
+  .footer-social a { font-size: 0.65rem; letter-spacing: 0.15em; text-transform: uppercase; color: var(--clay); text-decoration: none; transition: color 0.2s; }
+  .footer-social a:hover { color: var(--taupe); }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="nav-logo">Dr. Joy Vega, DMD</div>
+  <ul class="nav-links">
+    <li><a href="#about">About</a></li>
+    <li><a href="#expertise">Expertise</a></li>
+    <li><a href="#speaking">Speaking</a></li>
+    <li><a href="#contact">Contact</a></li>
+  </ul>
+</nav>
+
+<section class="hero">
+  <div class="hero-left">
+    <p class="hero-eyebrow"><span class="gold-rule"></span>Cosmetic Dentist · River Oaks, Houston</p>
+    <h1 class="hero-name">Dr. Mikenah<br><em>Joy</em> Vega, DMD</h1>
+    <p class="hero-tagline">Dentistry that feels<br>as good as it looks.</p>
+    <div class="hero-pills">
+      <span class="pill">Porcelain Veneers</span>
+      <span class="pill">Smile Design</span>
+      <span class="pill">Kois-Trained</span>
+      <span class="pill">Invisalign</span>
+      <span class="pill">Speaker</span>
+    </div>
+    <div class="hero-ctas">
+      <a href="https://www.riveroaksdentalarts.com/contact" class="btn-primary">Book a consult</a>
+      <a href="#about" class="btn-ghost">Learn more</a>
+    </div>
+  </div>
+  <div class="hero-right">
+    <div class="hero-photo-placeholder">
+      <div class="photo-icon">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9E8E7A" stroke-width="1"><circle cx="12" cy="8" r="4"/><path d="M4 20c0-4 4-6 8-6s8 2 8 6"/></svg>
+      </div>
+      <p class="photo-note">Portrait photography<br>coming soon</p>
+    </div>
+    <div class="hero-stat-bar">
+      <div class="hero-stat">
+        <span class="hero-stat-num">8+</span>
+        <span class="hero-stat-label">Years in Houston</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">Tufts</span>
+        <span class="hero-stat-label">University DMD</span>
+      </div>
+      <div class="hero-stat">
+        <span class="hero-stat-num">Kois</span>
+        <span class="hero-stat-label">Center Trained</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="about" id="about">
+  <div class="about-label"><span class="gold-rule"></span>About</div>
+  <div>
+    <h2 class="about-headline">A meticulous eye.<br>A <em>clinical</em> philosophy.</h2>
+    <p class="about-text">Dr. Mikenah Joy Vega — known to patients as Dr. Joy — is a cosmetic and restorative dentist practicing at River Oaks Dental Arts in Houston, Texas. She has a meticulous eye for detail and a firm belief that dentistry should feel as good as it looks.</p>
+    <p class="about-text">Her approach blends clinical precision with thoughtful design: every treatment is evaluated for function, longevity, and visual balance before a single tooth is touched. She is Kois Center-trained — a distinction held by only a small number of dentists in Houston — and practices through a comprehensive, evidence-based lens that prioritizes risk-based care and conservative treatment planning.</p>
+    <p class="about-text">Her philosophy is simple: diagnose thoroughly, treat precisely, and never over-treat. Patients trust her not only for her clinical skill, but for the way she listens — grounding every case in clarity, mutual respect, and long-term thinking.</p>
+    <p class="about-text">Outside the operatory, Dr. Joy is a competitive bodybuilder, a mentor to dental professionals, and a speaker on clinical excellence, personal brand, and building a career on your own terms. When she's not in the chair, you'll find her at Alphaland.</p>
+    <div class="about-credentials">
+      <div>
+        <span class="credential-title">Education</span>
+        <span class="credential-sub">Tufts University School of Dental Medicine, DMD<br>MCPHS University, BS Pre-Medicine & Health Studies</span>
+      </div>
+      <div>
+        <span class="credential-title">Advanced Training</span>
+        <span class="credential-sub">Kois Center for Advanced Dentistry<br>Invisalign Certified Provider</span>
+      </div>
+      <div>
+        <span class="credential-title">Practice</span>
+        <span class="credential-sub">River Oaks Dental Arts<br>2202 Waugh Drive · Houston, TX 77006</span>
+      </div>
+      <div>
+        <span class="credential-title">Focus Areas</span>
+        <span class="credential-sub">Porcelain Veneers · Smile Design<br>Full-Arch Cosmetics · Restorative Occlusion</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="expertise" id="expertise">
+  <div class="expertise-top">
+    <span class="expertise-label"><span class="gold-rule"></span>Clinical Expertise</span>
+    <h2 class="expertise-headline">Conservative.<br><em>Intentional.</em><br>Built to last.</h2>
+  </div>
+  <div class="expertise-grid">
+    <div class="expertise-item">
+      <span class="expertise-num">01</span>
+      <h3 class="expertise-name">Smile Design & Veneers</h3>
+      <p class="expertise-desc">High-end cosmetic dentistry beginning with digital planning and facial analysis — before any preparation. Porcelain veneers, smile makeovers, and full-arch aesthetics designed to last.</p>
+    </div>
+    <div class="expertise-item">
+      <span class="expertise-num">02</span>
+      <h3 class="expertise-name">Kois-Based Occlusion</h3>
+      <p class="expertise-desc">Evidence-based comprehensive diagnosis. Risk stratification, functional analysis, and restorative treatment designed for long-term stability — not just aesthetics.</p>
+    </div>
+    <div class="expertise-item">
+      <span class="expertise-num">03</span>
+      <h3 class="expertise-name">Invisalign & Clear Aligners</h3>
+      <p class="expertise-desc">Invisalign Smile Architect integrated as a cosmetic tool — alignment before porcelain, every time. The conservative path that protects your teeth and your investment.</p>
+    </div>
+  </div>
+</section>
+
+<section class="philosophy">
+  <div class="philosophy-inner">
+    <span class="philosophy-label">Clinical Philosophy</span>
+    <p class="philosophy-quote">"Great dentistry begins with trust, clarity,<br>and mutual respect."</p>
+    <p class="philosophy-sub">Every patient deserves to feel informed, empowered, and confident in their care — from the first conversation through long-term follow-up. That standard doesn't waver.</p>
+  </div>
+</section>
+
+<section class="speaking" id="speaking">
+  <div>
+    <p class="speaking-label"><span class="gold-rule"></span>Speaking & Collaboration</p>
+    <h2 class="speaking-headline">Built to share<br>what she's <em>lived.</em></h2>
+    <p class="speaking-text">Dr. Joy speaks to dental professionals and high-achieving women about building a career with intention — clinical excellence, personal brand, financial architecture, and the mindset to do it without shrinking. These aren't polished keynotes. They're lived systems, offered honestly.</p>
+    <div class="speaking-topics">
+      <div class="topic-row">The first five years: clinical identity & business foundations <span class="topic-arrow">→</span></div>
+      <div class="topic-row">Cosmetic dentistry as a conservative, design-first discipline <span class="topic-arrow">→</span></div>
+      <div class="topic-row">Practice acquisition: the operator's edge <span class="topic-arrow">→</span></div>
+      <div class="topic-row">Brand, content, and the dentist who leads with voice <span class="topic-arrow">→</span></div>
+      <div class="topic-row">Risk, identity, and building a life on your own terms <span class="topic-arrow">→</span></div>
+    </div>
+  </div>
+  <div class="speaking-aside">
+    <blockquote class="speaking-quote">"I was the wildcard.<br>Now I'm the house."</blockquote>
+    <span class="speaking-quote-attr">— Dr. Joy Vega</span>
+    <div class="speaking-box">
+      <span class="speaking-box-label">Invite Dr. Joy</span>
+      <p class="speaking-box-text">Available for podcasts, media interviews, dental CE events, and professional development engagements. Based in Houston, TX. Open to virtual and in-person.</p>
+      <a href="#contact" class="btn-primary" style="font-size:0.65rem; padding:0.85rem 1.5rem;">Send an inquiry</a>
+    </div>
+  </div>
+</section>
+
+<div class="section-divider"></div>
+
+<section class="contact" id="contact">
+  <div>
+    <p class="contact-label"><span class="gold-rule"></span>Let's connect</p>
+    <h2 class="contact-headline">Start the<br><em>conversation.</em></h2>
+    <p class="contact-text">Whether you're a patient exploring a smile transformation, a podcast host looking for a clinical voice with something to say, or a professional ready to collaborate — this is the right place to start.</p>
+    <div class="contact-links">
+      <a class="contact-link" href="https://www.riveroaksdentalarts.com/contact">
+        <span class="link-rule"></span>River Oaks Dental Arts
+      </a>
+      <a class="contact-link" href="https://instagram.com/drjoyy">
+        <span class="link-rule"></span>@drjoyy on Instagram
+      </a>
+      <a class="contact-link" href="tel:7135213131">
+        <span class="link-rule"></span>713-521-3131
+      </a>
+    </div>
+  </div>
+  <div class="contact-form">
+    <div class="form-group">
+      <label class="form-label">Full name</label>
+      <input class="form-input" type="text" placeholder="Your name">
+    </div>
+    <div class="form-group">
+      <label class="form-label">Email</label>
+      <input class="form-input" type="email" placeholder="your@email.com">
+    </div>
+    <div class="form-group">
+      <label class="form-label">I'm reaching out about</label>
+      <select class="form-select">
+        <option value="">Select one</option>
+        <option>Cosmetic consultation (River Oaks)</option>
+        <option>Podcast or media interview</option>
+        <option>Speaking engagement</option>
+        <option>Brand or content collaboration</option>
+        <option>Dental professional inquiry</option>
+      </select>
+    </div>
+    <div class="form-group">
+      <label class="form-label">Message</label>
+      <textarea class="form-textarea" placeholder="Tell me more..."></textarea>
+    </div>
+    <button class="form-submit">Send inquiry</button>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-logo">Dr. Joy Vega, DMD</div>
+  <div class="footer-copy">© 2025 Dr. Mikenah Joy Vega · Houston, TX</div>
+  <div class="footer-social">
+    <a href="https://instagram.com/drjoyy">Instagram</a>
+    <a href="#">LinkedIn</a>
+  </div>
+</footer>
+
+</body>
+</html>
