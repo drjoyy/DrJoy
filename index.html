@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Dr. Mikenah Joy Vega, DMD</title>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;1,9..144,300;1,9..144,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;1,400;1,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
   :root {
@@ -22,7 +22,7 @@
   }
   html { scroll-behavior: smooth; }
   body { font-family: 'Inter', sans-serif; background: var(--ivory); color: var(--ink); font-weight: 400; overflow-x: hidden; }
-  em { font-family: 'Fraunces', serif; font-style: italic; font-weight: 400; }
+  em { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 400; }
 
   /* ── NAVIGATION ── */
   nav {
@@ -32,7 +32,7 @@
     background: rgba(250,249,247,0.92); backdrop-filter: blur(12px);
     border-bottom: 1px solid var(--line);
   }
-  .nav-logo { font-family: 'Fraunces', serif; font-size: 1rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); }
+  .nav-logo { font-family: 'Playfair Display', serif; font-size: 1rem; font-weight: 500; letter-spacing: 0.14em; text-transform: uppercase; color: var(--ink); }
   .nav-links { display: flex; gap: 2.2rem; list-style: none; align-items: center; }
   .nav-links a { font-size: 0.7rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--graphite); text-decoration: none; transition: color 0.2s; }
   .nav-links a:hover { color: var(--ink); }
@@ -41,9 +41,9 @@
   .hero { display: grid; grid-template-columns: 1.05fr 1fr; gap: 4rem; align-items: center; padding: 4.5rem 3rem 5rem; max-width: 1280px; margin: 0 auto; }
   .hero-eyebrow { font-size: 0.68rem; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 500; color: var(--gold); margin-bottom: 1.6rem; display: flex; align-items: center; gap: 0.9rem; }
   .rule { display: inline-block; width: 36px; height: 1px; background: var(--gold); flex-shrink: 0; }
-  .hero-name { font-family: 'Fraunces', serif; font-size: clamp(2.8rem, 5.2vw, 4.4rem); font-weight: 300; line-height: 1.04; letter-spacing: -0.01em; color: var(--ink); }
+  .hero-name { font-family: 'Playfair Display', serif; font-size: clamp(2.8rem, 5.2vw, 4.4rem); font-weight: 400; line-height: 1.04; letter-spacing: -0.01em; color: var(--ink); }
   .hero-name em { color: var(--gold); }
-  .hero-tagline { font-family: 'Fraunces', serif; font-style: italic; font-weight: 300; font-size: clamp(1.25rem, 1.9vw, 1.5rem); color: var(--graphite); margin: 1.4rem 0 1.8rem; line-height: 1.4; }
+  .hero-tagline { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 400; font-size: clamp(1.25rem, 1.9vw, 1.5rem); color: var(--graphite); margin: 1.4rem 0 1.8rem; line-height: 1.4; }
   .hero-pills { display: flex; flex-wrap: wrap; gap: 0.5rem 0; margin-bottom: 2.2rem; border-top: 1px solid var(--line); border-bottom: 1px solid var(--line); padding: 0.85rem 0; }
   .pill { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: var(--graphite); }
   .pill:not(:last-child)::after { content: "·"; color: var(--gold); margin: 0 0.85rem; }
@@ -58,12 +58,12 @@
   .hero-photo img { width: 100%; height: auto; aspect-ratio: 1 / 1.08; object-fit: cover; object-position: center top; display: block; }
   .hero-stat-bar { position: absolute; bottom: 0; left: 0; right: 0; background: rgba(250,249,247,0.94); backdrop-filter: blur(8px); border-top: 1px solid var(--line); display: flex; justify-content: space-around; padding: 1rem 1rem; }
   .hero-stat { text-align: center; }
-  .hero-stat-num { font-family: 'Fraunces', serif; font-size: 1.4rem; font-weight: 400; color: var(--ink); display: block; }
+  .hero-stat-num { font-family: 'Playfair Display', serif; font-size: 1.4rem; font-weight: 400; color: var(--ink); display: block; }
   .hero-stat-label { font-size: 0.56rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--stone); display: block; margin-top: 0.25rem; }
 
   /* ── SECTION SHARED ── */
   .section-label { font-size: 0.68rem; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 500; color: var(--gold); margin-bottom: 1.4rem; display: flex; align-items: center; gap: 0.9rem; }
-  .headline { font-family: 'Fraunces', serif; font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-weight: 300; letter-spacing: -0.005em; line-height: 1.14; color: var(--ink); }
+  .headline { font-family: 'Playfair Display', serif; font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-weight: 400; letter-spacing: -0.005em; line-height: 1.14; color: var(--ink); }
   .headline em { color: var(--gold); }
   .section-divider { height: 1px; background: var(--line); max-width: 1184px; margin: 0 auto; }
 
@@ -81,21 +81,21 @@
   .expertise-top { display: flex; justify-content: space-between; align-items: flex-end; gap: 2rem; margin-bottom: 2.6rem; }
   .expertise-label { font-size: 0.68rem; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 500; color: var(--gold-soft); display: flex; align-items: center; gap: 0.9rem; }
   .expertise-label .rule { background: var(--gold-soft); }
-  .expertise-headline { font-family: 'Fraunces', serif; font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-weight: 300; color: var(--ivory); max-width: 460px; line-height: 1.14; }
+  .expertise-headline { font-family: 'Playfair Display', serif; font-size: clamp(1.9rem, 3.2vw, 2.6rem); font-weight: 400; color: var(--ivory); max-width: 460px; line-height: 1.14; }
   .expertise-headline em { color: var(--gold-soft); }
   .expertise-grid { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line-dark); }
   .expertise-item { padding: 2rem 1.8rem 2rem 0; border-right: 1px solid var(--line-dark); }
   .expertise-item:last-child { border-right: none; padding-right: 0; }
   .expertise-item:not(:first-child) { padding-left: 1.8rem; }
-  .expertise-num { font-family: 'Fraunces', serif; font-style: italic; font-size: 1rem; color: var(--gold-soft); margin-bottom: 1rem; display: block; }
-  .expertise-name { font-family: 'Fraunces', serif; font-size: 1.35rem; font-weight: 400; color: var(--ivory); margin-bottom: 0.7rem; line-height: 1.25; }
+  .expertise-num { font-family: 'Playfair Display', serif; font-style: italic; font-size: 1rem; color: var(--gold-soft); margin-bottom: 1rem; display: block; }
+  .expertise-name { font-family: 'Playfair Display', serif; font-size: 1.35rem; font-weight: 400; color: var(--ivory); margin-bottom: 0.7rem; line-height: 1.25; }
   .expertise-desc { font-size: 0.84rem; line-height: 1.75; color: rgba(250,249,247,0.72); }
 
   /* ── PHILOSOPHY ── */
   .philosophy { padding: 4.5rem 3rem; background: var(--porcelain); border-bottom: 1px solid var(--line); }
   .philosophy-inner { max-width: 760px; margin: 0 auto; text-align: center; }
   .philosophy-label { font-size: 0.68rem; letter-spacing: 0.3em; text-transform: uppercase; font-weight: 500; color: var(--gold); margin-bottom: 1.6rem; display: block; }
-  .philosophy-quote { font-family: 'Fraunces', serif; font-style: italic; font-weight: 300; font-size: clamp(1.7rem, 3.2vw, 2.5rem); color: var(--ink); line-height: 1.3; margin-bottom: 1.3rem; }
+  .philosophy-quote { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 400; font-size: clamp(1.7rem, 3.2vw, 2.5rem); color: var(--ink); line-height: 1.3; margin-bottom: 1.3rem; }
   .philosophy-sub { font-size: 0.92rem; line-height: 1.85; color: var(--graphite); max-width: 580px; margin: 0 auto; }
 
   /* ── SPEAKING ── */
@@ -107,7 +107,7 @@
   .topic-row:hover { padding-left: 0.7rem; }
   .topic-arrow { color: var(--gold); }
   .speaking-aside { padding-top: 3rem; }
-  .speaking-quote { font-family: 'Fraunces', serif; font-style: italic; font-weight: 300; font-size: 1.55rem; color: var(--ink); line-height: 1.4; border-left: 2px solid var(--gold); padding-left: 1.4rem; margin-bottom: 1rem; }
+  .speaking-quote { font-family: 'Playfair Display', serif; font-style: italic; font-weight: 400; font-size: 1.55rem; color: var(--ink); line-height: 1.4; border-left: 2px solid var(--gold); padding-left: 1.4rem; margin-bottom: 1rem; }
   .speaking-quote-attr { font-size: 0.66rem; letter-spacing: 0.2em; text-transform: uppercase; font-weight: 500; color: var(--stone); padding-left: 1.5rem; display: block; margin-bottom: 1.9rem; }
   .speaking-box { background: var(--white); border: 1px solid var(--line); border-radius: 4px; padding: 1.8rem; }
   .speaking-box-label { font-size: 0.64rem; letter-spacing: 0.26em; text-transform: uppercase; font-weight: 500; color: var(--gold); margin-bottom: 0.8rem; display: block; }
@@ -133,7 +133,7 @@
 
   /* ── FOOTER ── */
   footer { background: var(--ink); padding: 2rem 3rem; display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; }
-  .footer-logo { font-family: 'Fraunces', serif; font-size: 0.88rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-soft); }
+  .footer-logo { font-family: 'Playfair Display', serif; font-size: 0.88rem; font-weight: 400; letter-spacing: 0.14em; text-transform: uppercase; color: var(--gold-soft); }
   .footer-copy { font-size: 0.66rem; letter-spacing: 0.08em; color: rgba(250,249,247,0.5); }
   .footer-social { display: flex; gap: 1.4rem; }
   .footer-social a { font-size: 0.66rem; letter-spacing: 0.18em; text-transform: uppercase; font-weight: 500; color: rgba(250,249,247,0.65); text-decoration: none; transition: color 0.2s; }
